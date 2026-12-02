@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tipo_options">
+        <item>Sedán</item>
+        <item>SUV</item>
+        <item>Deportivo</item>
+        <item>Camioneta</item>
+        <item>Moto</item>
+    </string-array>
+    <string-array name="combustible_options">
+        <item>Gasolina</item>
+        <item>Diésel</item>
+        <item>Eléctrico</item>
+    </string-array>
+</resources>

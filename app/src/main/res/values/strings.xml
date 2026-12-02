@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LS Garage</string>
+    <string name="tagline">Tu garage en Los Santos</string>
+
+    <string name="btn_login">Entrar</string>
+    <string name="btn_register">Crear cuenta de dueño</string>
+    <string name="btn_have_account">Ya tengo cuenta</string>
+    <string name="title_login">Acceso del dueño</string>
+    <string name="title_register">Registro del dueño</string>
+    <string name="msg_welcome">Bienvenido, %1$s</string>
+    <string name="err_name">Ingresa tu nombre</string>
+    <string name="btn_mail">Escribir al taller</string>
+    <string name="err_no_app">No hay una app instalada para esta acción</string>
+    <string name="btn_track_map">Ver en mapa de Los Santos</string>
+    <string name="motor_ok">Buen estado</string>
+    <string name="err_no_cars">Registra un auto antes de rastrearlo</string>
+    <string name="no_fuel">Sin gasolina: el auto se detuvo</string>
+    <string name="sim_coords">Ruta simulada por Los Santos (sin GPS)</string>
+    <string name="msg_recalibrated">Ubicación recalibrada en Downtown</string>
+    <string name="btn_logout">Cerrar sesión</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_edit">Editar</string>
+    <string name="btn_share">Compartir estado</string>
+    <string name="btn_call_mechanic">Llamar al mecánico</string>
+    <string name="btn_open_map">Ver última posición</string>
+
+    <string name="hint_email">Correo del dueño</string>
+    <string name="hint_password">Contraseña (mín. 6)</string>
+    <string name="hint_password_confirm">Repetir contraseña</string>
+    <string name="hint_name">Nombre del dueño</string>
+    <string name="chk_show_password">Mostrar contraseña</string>
+    <string name="chk_remember_email">Recordar correo</string>
+
+    <string name="hint_patente">Patente (ej: AB1234 o BCDF12)</string>
+    <string name="hint_marca">Marca</string>
+    <string name="hint_modelo">Modelo</string>
+    <string name="hint_color">Color</string>
+    <string name="hint_gasolina">Nivel de gasolina (0-100)</string>
+    <string name="chk_motor_ok">Motor en buen estado</string>
+    <string name="rating_label">Condición general del auto</string>
+    <string name="label_transmision">Transmisión</string>
+    <string name="rb_manual">Manual</string>
+    <string name="rb_automatica">Automática</string>
+    <string name="label_tipo">Tipo de vehículo</string>
+    <string name="label_combustible">Combustible</string>
+
+    <string name="title_main">Garage del dueño</string>
+    <string name="card_sqlite_title">Mis autos (local)</string>
+    <string name="card_sqlite_desc">CRUD en SQLite, funciona sin Internet</string>
+    <string name="card_cloud_title">Garage en la nube</string>
+    <string name="card_cloud_desc">CRUD en Firebase Firestore</string>
+    <string name="card_tracking_title">Rastreo GPS en Los Santos</string>
+    <string name="card_tracking_desc">Tu auto en tiempo real sobre el mapa</string>
+    <string name="section_implicit">Acciones rápidas</string>
+    <string name="btn_wiki">Wiki de GTA V</string>
+    <string name="btn_maps">Abrir en Google Maps</string>
+
+    <string name="title_car_list">Mis autos</string>
+    <string name="title_car_form_new">Registrar auto</string>
+    <string name="title_car_form_edit">Editar auto</string>
+    <string name="title_car_detail">Estado del auto</string>
+    <string name="title_tracking">Rastreo en Los Santos</string>
+    <string name="title_cloud">Garage en la nube</string>
+
+    <string name="empty_list">Aún no tienes autos. Pulsa + para registrar tu primera patente.</string>
+    <string name="confirm_delete_title">¿Eliminar auto?</string>
+    <string name="confirm_delete_msg">Esta acción no se puede deshacer.</string>
+    <string name="msg_saved">Guardado correctamente</string>
+    <string name="msg_deleted">Eliminado</string>
+    <string name="msg_duplicate_plate">Esa patente ya está registrada</string>
+    <string name="msg_db_error">Error en la base de datos</string>
+
+    <string name="err_required">Campo obligatorio</string>
+    <string name="err_plate">Formato inválido. Use AB1234 o BCDF12</string>
+    <string name="err_range">Debe estar entre 0 y 100</string>
+    <string name="err_email">Correo no válido</string>
+    <string name="err_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="err_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="err_auth">No se pudo iniciar sesión: %1$s</string>
+    <string name="err_network">Sin conexión. Los datos locales siguen disponibles.</string>
+    <string name="err_no_gps">Activa el GPS y concede el permiso de ubicación</string>
+    <string name="err_firestore">Error en Firestore: %1$s</string>
+
+    <string name="status_ok">ÓPTIMAS CONDICIONES</string>
+    <string name="status_attention">REQUIERE ATENCIÓN</string>
+    <string name="status_low_fuel">Gasolina baja</string>
+    <string name="status_engine">Motor con falla</string>
+    <string name="status_poor">Condición deficiente</string>
+    <string name="label_fuel">Gasolina</string>
+    <string name="label_engine">Motor</string>
+    <string name="label_condition">Condición</string>
+
+    <string name="tracking_mode_gps">Modo: GPS real</string>
+    <string name="tracking_mode_sim">Modo: simulación GTA</string>
+    <string name="btn_toggle_mode">Cambiar modo</string>
+    <string name="btn_recalibrate">Recalibrar en Downtown</string>
+    <string name="tracking_impact">¡Impacto detectado! (%1$.1f m/s²)</string>
+    <string name="tracking_distance">Distancia: %1$.2f km</string>
+    <string name="tracking_coords">Lat %1$.5f · Lon %2$.5f</string>
+
+    <string name="cloud_add_title">Nuevo auto en la nube</string>
+    <string name="cloud_edit_title">Editar auto en la nube</string>
+    <string name="cloud_loading">Cargando desde Firestore…</string>
+    <string name="cloud_empty">No hay autos en la nube para este dueño.</string>
+    <string name="cloud_hint_long_press">Pulsa para editar · mantén presionado para eliminar</string>
+</resources>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ls_black"
+    android:orientation="vertical"
+    tools:ignore="HardcodedText">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/ls_panel"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:titleTextColor="@color/ls_orange" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Cabecera: imagen y estado -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/ls_panel"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="6dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/dtImage"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:layout_gravity="center_horizontal"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_car" />
+
+                    <TextView
+                        android:id="@+id/dtStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/dtReasons"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textColor="@color/ls_text_dim"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Gasolina con barra animada -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Gasolina"
+                android:textColor="@color/ls_teal"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ProgressBar
+                    android:id="@+id/dtProgressFuel"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="0dp"
+                    android:layout_height="14dp"
+                    android:layout_weight="1"
+                    android:max="100"
+                    android:progressBackgroundTint="@color/ls_panel_alt" />
+
+                <TextView
+                    android:id="@+id/dtGasolinaPct"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:textColor="@color/ls_text"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Tabla de datos del auto -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Ficha técnica"
+                android:textColor="@color/ls_teal"
+                android:textStyle="bold" />
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/ls_panel"
+                android:padding="12dp"
+                android:stretchColumns="1">
+
+                <TableRow>
+                    <TextView android:text="Patente" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtPatente" android:textColor="@color/ls_yellow" android:textStyle="bold" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Marca" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtMarca" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Modelo" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtModelo" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Color" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtColor" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Tipo" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtTipo" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Combustible" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtCombustible" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Transmisión" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtTransmision" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Motor" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <TextView android:id="@+id/dtMotor" android:textColor="@color/ls_text" android:padding="6dp" android:gravity="end" />
+                </TableRow>
+                <TableRow>
+                    <TextView android:text="Condición" android:textColor="@color/ls_text_dim" android:padding="6dp" />
+                    <RatingBar
+                        android:id="@+id/dtRating"
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:isIndicator="true"
+                        android:numStars="5"
+                        android:progressTint="@color/ls_yellow"
+                        android:stepSize="1" />
+                </TableRow>
+            </TableLayout>
+
+            <!-- Acciones implícitas -->
+            <Button
+                android:id="@+id/btnShareDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/ls_panel_alt"
+                android:text="@string/btn_share"
+                android:textColor="@color/ls_text" />
+
+            <Button
+                android:id="@+id/btnCallDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="@color/ls_panel_alt"
+                android:text="@string/btn_call_mechanic"
+                android:textColor="@color/ls_text" />
+
+            <Button
+                android:id="@+id/btnOpenLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="@color/ls_panel_alt"
+                android:text="@string/btn_open_map"
+                android:textColor="@color/ls_text" />
+
+            <!-- Acciones explícitas -->
+            <Button
+                android:id="@+id/btnTracking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="@color/ls_teal"
+                android:text="@string/btn_track_map"
+                android:textColor="@color/ls_black"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="@color/ls_orange"
+                android:text="@string/btn_edit"
+                android:textColor="@color/ls_black"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="@color/ls_red"
+                android:text="@string/btn_delete"
+                android:textColor="@color/ls_black" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

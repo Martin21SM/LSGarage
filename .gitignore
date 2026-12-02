@@ -1,0 +1,16 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# Credenciales: NO se publican (el docente recibe el APK y el repositorio sin estas claves)
+app/google-services.json
+*.jks
+*.keystore

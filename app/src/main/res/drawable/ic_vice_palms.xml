@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="220dp"
+    android:viewportWidth="360"
+    android:viewportHeight="220">
+
+    <!-- Sol estilo Vice City Sunset -->
+    <path
+        android:fillColor="#33FF2A85"
+        android:pathData="M180,55 A52,52 0 1,0 180,159 A52,52 0 1,0 180,55 Z" />
+    <path
+        android:fillColor="#44FFB800"
+        android:pathData="M135,95 L225,95 L223,101 L137,101 Z M131,109 L229,109 L227,116 L133,116 Z M134,124 L226,124 L222,131 L138,131 Z" />
+
+    <!-- Tronco Palmera Izquierda -->
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M56,220 C62,175 74,132 92,98 L100,101 C83,136 73,176 69,220 Z" />
+
+    <!-- Hojas Palmera Izquierda -->
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M96,100 C74,84 48,88 30,105 C50,97 72,96 93,104 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M96,99 C80,72 56,64 34,72 C57,72 77,80 94,102 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M97,99 C96,70 82,50 62,46 C78,56 89,74 95,100 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M98,100 C114,76 136,68 156,76 C135,76 116,84 99,103 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M97,101 C118,90 140,94 155,112 C137,102 117,99 97,105 Z" />
+
+    <!-- Tronco Palmera Derecha (más alta) -->
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M298,220 C292,165 278,112 256,68 L248,71 C268,115 280,166 285,220 Z" />
+
+    <!-- Hojas Palmera Derecha -->
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M252,70 C276,52 305,56 326,75 C303,66 279,65 255,74 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M252,69 C270,40 296,30 321,39 C295,40 273,49 254,72 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M251,69 C252,38 268,16 290,12 C272,23 260,42 253,70 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M250,70 C231,44 206,36 184,45 C208,45 229,54 249,73 Z" />
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M251,71 C228,59 203,64 186,84 C206,73 229,69 251,75 Z" />
+
+    <!-- Silueta inferior de horizonte / costa -->
+    <path
+        android:fillColor="#07040C"
+        android:pathData="M0,206 Q90,198 180,205 T360,202 L360,220 L0,220 Z" />
+</vector>

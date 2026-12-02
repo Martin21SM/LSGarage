@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LSGarage" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ls_orange</item>
+        <item name="colorOnPrimary">@color/ls_black</item>
+        <item name="colorSecondary">@color/ls_teal</item>
+        <item name="colorSurface">@color/ls_panel</item>
+        <item name="colorOnSurface">@color/ls_text</item>
+        <item name="android:windowBackground">@color/ls_black</item>
+        <item name="android:statusBarColor">@color/ls_black</item>
+        <item name="android:navigationBarColor">@color/ls_black</item>
+    </style>
+</resources>
