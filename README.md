@@ -136,36 +136,19 @@ No se exige sincronización entre ambas bases.
 
 ---
 
-## 7. Plan de pruebas (≥ 5 requeridas)
-
-Completar la columna *Resultado obtenido* al ejecutar cada prueba en el dispositivo.
-
-| # | Prueba | Resultado esperado | Resultado obtenido | Hallazgo / acción |
-|---|---|---|---|---|
-| 1 | **Navegación** | Splash → Login (sin sesión) o Main (con sesión). Cada tarjeta y botón abre su pantalla. Botón atrás vuelve a la pantalla anterior. | | |
-| 2 | **Validaciones** | Patente inválida (`AB12`) muestra error; patente en formato `AB1234` o `BCDF12` se acepta. Gasolina fuera de 0–100 muestra error. Correo y contraseña (<6) rechazados. Patente duplicada se rechaza. | | |
-| 3 | **CRUD SQLite** | Crear, listar, editar y eliminar (con confirmación). Al cerrar y abrir la app los datos siguen y funcionan en modo avión. | | |
-| 4 | **CRUD Firestore** | Crear, editar y eliminar en la nube; el listado se actualiza solo. Sin conexión muestra error claro. | | |
-| 5 | **Seguridad y permisos** | Sin sesión no se accede a *Garage en la nube*. Un dueño no ve autos de otro (regla `ownerUid`, probar con el *Rules Playground* de Firebase). Rechazo del permiso de ubicación activa el modo simulación. | | |
-| 6 | **Sensores, GPS y hilos** | Agitar el teléfono registra impacto y suena alerta. La simulación se mueve sin trabar la UI. Con GPS, el auto se mueve al caminar. | | |
-
-**Pruebas de seguridad controladas** (solo sobre la propia app y su entorno autorizado): intentar leer y escribir un documento de otro `ownerUid` desde el *Rules Playground*; intentar escribir `gasolina = 150` (debe rechazar la regla); intentar crear un auto sin sesión.
-
----
-
-## 8. Capturas de pantalla (mínimo 4)
+## 7. Capturas de pantalla (mínimo 4)
 
 Agregar en `docs/capturas/`: login, lista de autos, ficha técnica del auto, mapa de rastreo, garage en la nube.
 
 ---
 
-## 9. Integración IoT (opcional)
+## 8. Integración IoT (opcional)
 
 No implementada en esta versión. Podría conectarse un ESP32 que publique gasolina y temperatura del motor, leídos por la app. No otorga puntaje adicional según la pauta.
 
 ---
 
-## 10. Limitaciones conocidas
+## 9. Limitaciones conocidas
 
 - El mapa es una representación estilizada: no coincide con la geografía real del juego.
 - El modo GPS real necesita un teléfono con GPS. En emulador se usa la simulación.
