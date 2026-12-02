@@ -138,7 +138,9 @@ No se exige sincronización entre ambas bases.
 
 ## 7. Capturas de pantalla (mínimo 4)
 
-Agregar en `docs/capturas/`: login, lista de autos, ficha técnica del auto, mapa de rastreo, garage en la nube.
+| Login | Menú principal |
+|:---:|:---:|
+| <img src="Capturas/Login.png" width="260" alt="Login"> | <img src="Capturas/Menu.png" width="260" alt="Menú principal"> |
 
 ---
 
