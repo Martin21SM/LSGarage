@@ -138,9 +138,13 @@ No se exige sincronización entre ambas bases.
 
 ## 7. Capturas de pantalla (mínimo 4)
 
-| Login | Menú principal |
+| Login | Crear cuenta |
 |:---:|:---:|
-| <img src="Capturas/Login.png" width="260" alt="Login"> | <img src="Capturas/Menu.png" width="260" alt="Menú principal"> |
+| <img src="Capturas/Login.png" width="260" alt="Login"> | <img src="Capturas/Crear%20Cuenta.png" width="260" alt="Crear cuenta"> |
+
+| Menú principal | Registro de auto |
+|:---:|:---:|
+| <img src="Capturas/Menu.png" width="260" alt="Menú principal"> | <img src="Capturas/Registro%20Auto.png" width="260" alt="Registro de auto"> |
 
 ---
 
